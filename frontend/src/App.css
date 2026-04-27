@@ -1,0 +1,225 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #eef2ff, #f8fafc);
+  min-height: 100vh;
+  color: #1f2937;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+  width: 88%;
+  max-width: 1100px;
+  margin: 45px auto;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px;
+  border-radius: 22px;
+  box-shadow: 0 20px 45px rgba(37, 99, 235, 0.15);
+}
+
+/* PAGE TITLE */
+
+h1 {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 30px;
+  color: #1e3a8a;
+}
+
+/* FORM SECTION */
+
+.customer-form {
+  display: flex;
+  gap: 14px;
+  background: #f8fafc;
+  padding: 18px;
+  border-radius: 16px;
+  margin-bottom: 32px;
+  box-shadow: inset 0 0 0 1px #e5e7eb;
+}
+
+.customer-form input {
+  flex: 1;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+  background: white;
+}
+
+.customer-form input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.customer-form button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.customer-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* TABLE WRAPPER FOR HORIZONTAL SCROLL */
+
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+}
+
+/* TABLE */
+
+table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  background: white;
+}
+
+/* TABLE HEADER */
+
+thead {
+  background: linear-gradient(135deg, #1d4ed8, #4f46e5);
+  color: white;
+}
+
+th {
+  padding: 18px;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* TABLE BODY */
+
+td {
+  padding: 16px 18px;
+  font-size: 15px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+tbody tr:hover {
+  background: #eef2ff;
+}
+
+/* DELETE BUTTON */
+
+.delete-btn {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(220, 38, 38, 0.25);
+}
+
+/* RESPONSIVE BREAKPOINTS */
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+  .container {
+    width: 95%;
+    padding: 25px;
+  }
+
+  table {
+    min-width: 550px;
+  }
+
+  th {
+    font-size: 13px;
+    padding: 14px;
+  }
+
+  td {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+/* Small tablets / large phones */
+
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .customer-form {
+    flex-direction: column;
+  }
+
+  .customer-form button {
+    width: 100%;
+  }
+
+  table {
+    min-width: 480px;
+  }
+
+  th {
+    font-size: 12px;
+    padding: 12px;
+  }
+
+  td {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+  table {
+    min-width: 420px;
+  }
+
+  th {
+    font-size: 11px;
+    padding: 10px;
+  }
+
+  td {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .delete-btn {
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+}
