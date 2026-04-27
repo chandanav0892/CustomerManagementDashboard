@@ -9,7 +9,7 @@ function App() {
     phone: "",
   });
 
-  const API_URL = "http://localhost:8000/customers";
+  const API_URL = import.meta.env.VITE_API_URL;
 
   const fetchCustomers = async () => {
     const response = await fetch(API_URL);
